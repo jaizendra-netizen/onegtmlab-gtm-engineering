@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://jaizendra-netizen.github.io/onegtmlab-gtm-engineering/sitemap.xml
